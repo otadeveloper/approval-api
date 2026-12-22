@@ -16,6 +16,11 @@ public class PurchaseRequest {
         this.amount = amount;
     }
 
+    public void update(String description, BigDecimal amount) {
+        this.description = description;
+        this.amount = amount;
+    }
+
     public Long getId() { return id; }
     public String getDescription() { return description; }
     public BigDecimal getAmount() { return amount; }
